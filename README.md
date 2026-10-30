@@ -1,18 +1,22 @@
-# DeepSignal — Traffic Signal Control via LLM
+# DeepSignal — Traffic Signal Control Model Family
 
 [中文 README](README_zh.md)
 
-DeepSignal is our suite of fine-tuned large language models for **traffic-signal control**. The current releases include three models:
+**DeepSignal** is AIMS Laboratory's family of models for **traffic-signal control**, spanning phase decisions, cycle timing and visual control. This page is the shared entry point for the DeepSignal product series.
 
-- **DeepSignal-Phase-4B-V1** — next signal-phase prediction (predicts which phase to activate next and for how long)
-- **DeepSignal-CyclePlan-4B-V1** — signal-cycle timing optimization (outputs green-time allocation for every phase in the upcoming cycle)
-- **DeepSignal-CyclePlan-4B-V1.2** — updated CyclePlan release with stronger executable timing-plan generation, faster response, and improved queue/delay behavior
+## Model Family
 
-All models are available on Hugging Face under the same repository:
+| Series | Purpose | Released models | Details |
+|---|---|---|---|
+| **DeepSignal Phase** | Predict the next signal phase and its duration | DeepSignal-Phase-4B-V1 | [Phase model](#deepsignal-phase-4b-v1) |
+| **DeepSignal CyclePlan** | Allocate green time across phases in the next signal cycle | DeepSignal-CyclePlan-4B-V1, DeepSignal-CyclePlan-4B-V1.2 | [CyclePlan V1](#deepsignal-cycleplan-4b-v1) · [CyclePlan V1.2](#deepsignal-cycleplan-4b-v12) |
+| **DeepSignal S1** | Select signal actions directly from intersection camera views and current signal context | DeepSignal-S1-1.0 | [S1 release page](https://github.com/AIMS-Laboratory/DeepSignal-S1) |
 
-**Model (Hugging Face)**: [`AIMS2025/DeepSignal`](https://huggingface.co/AIMS2025/DeepSignal) (contains both Phase and CyclePlan model files)
+**Model downloads (Hugging Face):** [Phase and CyclePlan](https://huggingface.co/AIMS2025/DeepSignal) · [S1](https://huggingface.co/AIMS2025/DeepSignal-S1). See each model page for access requirements.
 
-This repository also contains a SUMO-based simulation stack and an MCP server to run closed-loop interaction between the LLM and traffic simulations, to evaluate the performance of various baseline signal control models/algorithms. Currently, this repository does not include the code for fine-tuning the large language model.
+S1 is the visual decision series within the DeepSignal family. Its release page, code, evaluation results and reproduction instructions are maintained in the dedicated [DeepSignal-S1 repository](https://github.com/AIMS-Laboratory/DeepSignal-S1).
+
+The documentation below covers the Phase and CyclePlan models. This repository also contains a SUMO-based simulation stack and an MCP server to run closed-loop interaction between the LLM and traffic simulations, to evaluate the performance of various baseline signal control models/algorithms. Currently, this repository does not include the code for fine-tuning the large language model.
 
 ## Team
 
