@@ -1,18 +1,22 @@
-# DeepSignal ——交通信号控制大模型
+# DeepSignal —— 交通信号控制模型家族
 
 [English README](README.md)
 
-DeepSignal 是我们自主微调的交通信号控制大模型套件。当前发布版本包括三个模型：
+**DeepSignal** 是 AIMS Laboratory 面向**交通信号控制**的模型品牌，涵盖相位决策、周期配时与视觉控制。本页是 DeepSignal 各产品系列的统一入口。
 
-- **DeepSignal-Phase-4B-V1** —— 下一信号相位预测（预测下一个激活的相位及其持续时间）
-- **DeepSignal-CyclePlan-4B-V1** —— 信号周期配时优化（输出下一周期各相位的绿灯时间分配）
-- **DeepSignal-CyclePlan-4B-V1.2** —— CyclePlan 后续版本更新，进一步强化可执行配时输出、响应速度与排队/延误表现
+## 产品系列
 
-模型均可在 Hugging Face 获取：
+| 系列 | 主要用途 | 已发布模型 | 详细介绍 |
+|---|---|---|---|
+| **DeepSignal Phase** | 预测下一信号相位及其持续时间 | DeepSignal-Phase-4B-V1 | [Phase 模型](#deepsignal-phase-4b-v1) |
+| **DeepSignal CyclePlan** | 分配下一信号周期各相位的绿灯时间 | DeepSignal-CyclePlan-4B-V1、DeepSignal-CyclePlan-4B-V1.2 | [CyclePlan V1](#deepsignal-cycleplan-4b-v1) · [CyclePlan V1.2](#deepsignal-cycleplan-4b-v12) |
+| **DeepSignal S1** | 根据路口摄像头画面与当前信号状态直接选择信号动作 | DeepSignal-S1-1.0 | [S1 发布页](https://github.com/AIMS-Laboratory/DeepSignal-S1/blob/main/README.zh-CN.md) |
 
-**模型地址（Hugging Face）**：[`AIMS2025/DeepSignal`](https://huggingface.co/AIMS2025/DeepSignal)（包含 Phase 和 CyclePlan 两个模型文件）
+**模型下载（Hugging Face）：** [Phase 与 CyclePlan](https://huggingface.co/AIMS2025/DeepSignal) · [S1](https://huggingface.co/AIMS2025/DeepSignal-S1)。访问要求以各模型页面为准。
 
-本仓库同时包含基于 SUMO 的仿真评估环境与 MCP Server，用于让大模型与交通仿真进行闭环交互，以评估各个基准信控模型/算法的效果，并与 DeepSignal 模型进行对比。本仓库暂不包含用以微调大模型的代码。
+S1 是 DeepSignal 模型家族中的视觉决策系列，其发布页、代码、评测结果与复现说明在独立的 [DeepSignal-S1 仓库](https://github.com/AIMS-Laboratory/DeepSignal-S1)维护。
+
+以下文档介绍 Phase 与 CyclePlan 模型。本仓库同时包含基于 SUMO 的仿真评估环境与 MCP Server，用于让大模型与交通仿真进行闭环交互，以评估各个基准信控模型/算法的效果，并与 DeepSignal 模型进行对比。本仓库暂不包含用以微调大模型的代码。
 
 ## 团队信息
 
