@@ -6,12 +6,15 @@
 
 ## Model Family
 
-| Series | Purpose | Released models | Details |
-|---|---|---|---|
-| **DeepSignal Phase** | Predict the next signal phase and its duration | DeepSignal-Phase-4B-V1 | [Phase model](#deepsignal-phase-4b-v1) |
-| **DeepSignal CyclePlan** | Allocate green time across phases in the next signal cycle | DeepSignal-CyclePlan-4B-V1, DeepSignal-CyclePlan-4B-V1.2 | [CyclePlan V1](#deepsignal-cycleplan-4b-v1) · [CyclePlan V1.2](#deepsignal-cycleplan-4b-v12) |
-| **DeepSignal S1** | Select signal actions directly from intersection camera views and current signal context | DeepSignal-S1-1.0 | [S1 release page](https://github.com/AIMS-Laboratory/DeepSignal-S1) |
-| **DeepSignal S1 1.2** | Choose whether to extend the current green or serve another movement | DeepSignal-S1-1.2 | [Overview](#deepsignal-s1-12) · [v1.2.0 release](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0) |
+| Series | Purpose | Released models | Details | Release date |
+|---|---|---|---|---|
+| **DeepSignal Phase** | Predict the next signal phase and its duration | DeepSignal-Phase-4B-V1 | [Phase model](#deepsignal-phase-4b-v1) | 2025-12-16 |
+| **DeepSignal CyclePlan** | Allocate green time across phases in the next signal cycle | DeepSignal-CyclePlan-4B-V1 | [CyclePlan V1](#deepsignal-cycleplan-4b-v1) | 2026-02-22 |
+| **DeepSignal CyclePlan** | Allocate green time across phases in the next signal cycle | DeepSignal-CyclePlan-4B-V1.2 | [CyclePlan V1.2](#deepsignal-cycleplan-4b-v12) | 2026-07-01 |
+| **DeepSignal S1** | Select signal actions directly from intersection camera views and current signal context | DeepSignal-S1-1.0 | [S1 release page](https://github.com/AIMS-Laboratory/DeepSignal-S1) | [2026-10-26](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.0.0) |
+| **DeepSignal S1 1.2** | Choose whether to extend the current green or serve another movement | DeepSignal-S1-1.2 | [Overview](#deepsignal-s1-12) · [v1.2.0 release](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0) | [2026-12-26](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0) |
+
+*Phase V1 is listed by its original release date as DeepSignal-4B-V1. S1 dates follow the corresponding GitHub releases.*
 
 **Model downloads (Hugging Face):** [Phase and CyclePlan](https://huggingface.co/AIMS2025/DeepSignal) · [S1](https://huggingface.co/AIMS2025/DeepSignal-S1). See each model page for access requirements.
 

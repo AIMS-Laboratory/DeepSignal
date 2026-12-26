@@ -6,12 +6,15 @@
 
 ## 产品系列
 
-| 系列 | 主要用途 | 已发布模型 | 详细介绍 |
-|---|---|---|---|
-| **DeepSignal Phase** | 预测下一信号相位及其持续时间 | DeepSignal-Phase-4B-V1 | [Phase 模型](#deepsignal-phase-4b-v1) |
-| **DeepSignal CyclePlan** | 分配下一信号周期各相位的绿灯时间 | DeepSignal-CyclePlan-4B-V1、DeepSignal-CyclePlan-4B-V1.2 | [CyclePlan V1](#deepsignal-cycleplan-4b-v1) · [CyclePlan V1.2](#deepsignal-cycleplan-4b-v12) |
-| **DeepSignal S1** | 根据路口摄像头画面与当前信号状态直接选择信号动作 | DeepSignal-S1-1.0 | [S1 发布页](https://github.com/AIMS-Laboratory/DeepSignal-S1/blob/main/README.zh-CN.md) |
-| **DeepSignal S1 1.2** | 由多模态大模型选择延长绿灯或切换放行方向 | DeepSignal-S1-1.2 | [版本介绍](#deepsignal-s1-12) · [v1.2.0 发布页](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0) |
+| 系列 | 主要用途 | 已发布模型 | 详细介绍 | 发布时间 |
+|---|---|---|---|---|
+| **DeepSignal Phase** | 预测下一信号相位及其持续时间 | DeepSignal-Phase-4B-V1 | [Phase 模型](#deepsignal-phase-4b-v1) | 2025-12-16 |
+| **DeepSignal CyclePlan** | 分配下一信号周期各相位的绿灯时间 | DeepSignal-CyclePlan-4B-V1 | [CyclePlan V1](#deepsignal-cycleplan-4b-v1) | 2026-02-22 |
+| **DeepSignal CyclePlan** | 分配下一信号周期各相位的绿灯时间 | DeepSignal-CyclePlan-4B-V1.2 | [CyclePlan V1.2](#deepsignal-cycleplan-4b-v12) | 2026-07-01 |
+| **DeepSignal S1** | 根据路口摄像头画面与当前信号状态直接选择信号动作 | DeepSignal-S1-1.0 | [S1 发布页](https://github.com/AIMS-Laboratory/DeepSignal-S1/blob/main/README.zh-CN.md) | [2026-10-26](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.0.0) |
+| **DeepSignal S1 1.2** | 由多模态大模型选择延长绿灯或切换放行方向 | DeepSignal-S1-1.2 | [版本介绍](#deepsignal-s1-12) · [v1.2.0 发布页](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0) | [2026-12-26](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0) |
+
+*Phase V1 按原名 DeepSignal-4B-V1 的首次发布日期列出。S1 系列采用对应 GitHub Release 的发布日期。*
 
 **模型下载（Hugging Face）：** [Phase 与 CyclePlan](https://huggingface.co/AIMS2025/DeepSignal) · [S1](https://huggingface.co/AIMS2025/DeepSignal-S1)。访问要求以各模型页面为准。
 
