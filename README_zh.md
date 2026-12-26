@@ -11,10 +11,23 @@
 | **DeepSignal Phase** | 预测下一信号相位及其持续时间 | DeepSignal-Phase-4B-V1 | [Phase 模型](#deepsignal-phase-4b-v1) |
 | **DeepSignal CyclePlan** | 分配下一信号周期各相位的绿灯时间 | DeepSignal-CyclePlan-4B-V1、DeepSignal-CyclePlan-4B-V1.2 | [CyclePlan V1](#deepsignal-cycleplan-4b-v1) · [CyclePlan V1.2](#deepsignal-cycleplan-4b-v12) |
 | **DeepSignal S1** | 根据路口摄像头画面与当前信号状态直接选择信号动作 | DeepSignal-S1-1.0 | [S1 发布页](https://github.com/AIMS-Laboratory/DeepSignal-S1/blob/main/README.zh-CN.md) |
+| **DeepSignal S1 1.2** | 由多模态大模型选择延长绿灯或切换放行方向 | DeepSignal-S1-1.2 | [版本介绍](#deepsignal-s1-12) · [v1.2.0 发布页](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0) |
 
 **模型下载（Hugging Face）：** [Phase 与 CyclePlan](https://huggingface.co/AIMS2025/DeepSignal) · [S1](https://huggingface.co/AIMS2025/DeepSignal-S1)。访问要求以各模型页面为准。
 
 S1 是 DeepSignal 模型家族中的视觉决策系列，其发布页、代码、评测结果与复现说明在独立的 [DeepSignal-S1 仓库](https://github.com/AIMS-Laboratory/DeepSignal-S1)维护。
+
+### DeepSignal S1 1.2
+
+**下一轮绿灯，给谁？** DeepSignal S1 1.2 是专为交通信号控制训练的多模态大模型。它结合各进口的视频画面、车流变化和当前信号状态，在安全规则允许的范围内，直接选择延长绿灯或切换放行方向。
+
+在一场 16 分钟的单路口仿真中，两套方案共用 439 辆车的发车计划。与事先用历史车流优化的固定配时相比，S1 在高峰结束时累计多过线 **37 辆**，全程结束时多过线 **2 辆**。本场车均延误从 **70.1 秒降至 39.0 秒**，减少 **44.4%**。
+
+[模型介绍与对照方法](https://github.com/AIMS-Laboratory/DeepSignal-S1/blob/v1.2.0/docs/s1-1.2/README.zh-CN.md) · [90 秒中文短片](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-zh.mp4) · [16 分钟双语原速回放](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4) · [v1.2.0 发布与下载](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0)
+
+本次发布提供演示和汇总数据，未附 1.2 模型权重。
+
+---
 
 以下文档介绍 Phase 与 CyclePlan 模型。本仓库同时包含基于 SUMO 的仿真评估环境与 MCP Server，用于让大模型与交通仿真进行闭环交互，以评估各个基准信控模型/算法的效果，并与 DeepSignal 模型进行对比。本仓库暂不包含用以微调大模型的代码。
 
@@ -169,6 +182,7 @@ DeepSignal-CyclePlan-4B-V1.2 是 CyclePlan 系列的后续版本更新，适用�
 - **2025-12-16**：发布 DeepSignal-4B-V1（下一信号相位预测模型）。
 - **2026-02-22**：原模型更名为 **DeepSignal-Phase-4B-V1**；发布 **DeepSignal-CyclePlan-4B-V1**（信号周期配时优化模型）。
 - **2026-07-01**：发布 **DeepSignal-CyclePlan-4B-V1.2**。
+- **2026-12-26**　发布 [DeepSignal S1 1.2（v1.2.0）](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0)，提供中英文介绍、独立仿真演示和逐秒数据。
 
 ## 场景（训练 vs 未参与训练的评估）
 

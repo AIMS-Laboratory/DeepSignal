@@ -11,10 +11,23 @@
 | **DeepSignal Phase** | Predict the next signal phase and its duration | DeepSignal-Phase-4B-V1 | [Phase model](#deepsignal-phase-4b-v1) |
 | **DeepSignal CyclePlan** | Allocate green time across phases in the next signal cycle | DeepSignal-CyclePlan-4B-V1, DeepSignal-CyclePlan-4B-V1.2 | [CyclePlan V1](#deepsignal-cycleplan-4b-v1) · [CyclePlan V1.2](#deepsignal-cycleplan-4b-v12) |
 | **DeepSignal S1** | Select signal actions directly from intersection camera views and current signal context | DeepSignal-S1-1.0 | [S1 release page](https://github.com/AIMS-Laboratory/DeepSignal-S1) |
+| **DeepSignal S1 1.2** | Choose whether to extend the current green or serve another movement | DeepSignal-S1-1.2 | [Overview](#deepsignal-s1-12) · [v1.2.0 release](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0) |
 
 **Model downloads (Hugging Face):** [Phase and CyclePlan](https://huggingface.co/AIMS2025/DeepSignal) · [S1](https://huggingface.co/AIMS2025/DeepSignal-S1). See each model page for access requirements.
 
 S1 is the visual decision series within the DeepSignal family. Its release page, code, evaluation results and reproduction instructions are maintained in the dedicated [DeepSignal-S1 repository](https://github.com/AIMS-Laboratory/DeepSignal-S1).
+
+### DeepSignal S1 1.2
+
+**Which direction gets the next green?** DeepSignal S1 1.2 is a large multimodal model trained for traffic signal control. It uses video from each approach, changes in traffic and the current signal state to choose whether to extend the green or serve another permitted movement. The controller enforces safety rules.
+
+In a 16-minute simulation at one intersection, both controllers used the same schedule for 439 vehicles. Compared with a fixed-time plan optimized on prior traffic, S1 recorded **37 more stop-line crossings** by the end of peak demand and **two more** by the end of the run. Average delay in this example fell from **70.1 to 39.0 seconds per vehicle**, a **44.4%** reduction.
+
+[Model overview and comparison design](https://github.com/AIMS-Laboratory/DeepSignal-S1/blob/v1.2.0/docs/s1-1.2/README.md) · [90 s with English subtitles](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4) · [16 min bilingual replay at 1×](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4) · [v1.2.0 release and downloads](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0)
+
+This release includes the demonstration and aggregate data. It does not include the 1.2 model weights.
+
+---
 
 The documentation below covers the Phase and CyclePlan models. This repository also contains a SUMO-based simulation stack and an MCP server to run closed-loop interaction between the LLM and traffic simulations, to evaluate the performance of various baseline signal control models/algorithms. Currently, this repository does not include the code for fine-tuning the large language model.
 
@@ -169,6 +182,7 @@ Output requirements (must strictly follow):
 - **2025-12-16**: Released DeepSignal-4B-V1 (next signal-phase prediction model).
 - **2026-02-22**: Renamed the original model to **DeepSignal-Phase-4B-V1**; released **DeepSignal-CyclePlan-4B-V1** (signal-cycle timing optimization model).
 - **2026-07-01**: Released **DeepSignal-CyclePlan-4B-V1.2**.
+- **2026-12-26** · Released [DeepSignal S1 1.2 (v1.2.0)](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0) with a bilingual overview, an independent simulation demo and per-second data.
 
 ## Scenarios (training vs hold-out evaluation)
 
