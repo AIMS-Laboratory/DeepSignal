@@ -28,7 +28,7 @@ S1 is the visual decision series within the DeepSignal family. Its release page,
 
 In a 16-minute simulation at one intersection, both controllers used the same schedule for 439 vehicles. Compared with a fixed-time plan optimized on prior traffic, S1 recorded **37 more stop-line crossings** by the end of peak demand and **two more** by the end of the run. Average delay in this example fell from **70.1 to 39.0 seconds per vehicle**, a **44.4%** reduction.
 
-**Standard four-way intersection** · [Model overview and comparison design](https://github.com/AIMS-Laboratory/DeepSignal-S1/blob/v1.2.0/docs/s1-1.2/README.md) · [90 s with English subtitles](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4) · [16 min bilingual replay at 1×](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4) · [v1.2.0 release and downloads](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0)
+**Standard four-way intersection** · [Model overview and comparison design](https://github.com/AIMS-Laboratory/DeepSignal-S1/blob/00d0198a32bc4d241d2cbcaa50504b224bf15491/docs/s1-1.2/README.md) · [90 s with English subtitles](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4) · [16 min bilingual replay at 1×](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4) · [v1.2.0 release and downloads](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0)
 
 **Four more junctions · 90 seconds each · Chinese and English subtitles**
 
