@@ -24,6 +24,8 @@ S1 是 DeepSignal 模型家族中的视觉决策系列，其发布页、代码�
 
 **下一轮绿灯，给谁？** DeepSignal S1 1.2 是专为交通信号控制训练的多模态大模型。它结合各进口的视频画面、车流变化和当前信号状态，在安全规则允许的范围内，直接选择延长绿灯或切换放行方向。
 
+**[打开互动演示](https://huggingface.co/spaces/AIMS2025/DeepSignal-S1-Demo?lang=zh)** 先选放行方向，再看 S1 的两次仿真回放。拖动 16 分钟时间轴，对比过线数和车均延误。
+
 在一场 16 分钟的单路口仿真中，两套方案共用 439 辆车的发车计划。与事先用历史车流优化的固定配时相比，S1 在高峰结束时累计多过线 **37 辆**，全程结束时多过线 **2 辆**。本场车均延误从 **70.1 秒降至 39.0 秒**，减少 **44.4%**。
 
 **标准十字路口** · [模型介绍与对照方法](https://github.com/AIMS-Laboratory/DeepSignal-S1/blob/v1.2.0/docs/s1-1.2/README.zh-CN.md) · [90 秒中文短片](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-zh.mp4) · [16 分钟双语原速回放](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4) · [v1.2.0 发布与下载](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0)
