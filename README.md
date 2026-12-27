@@ -26,7 +26,14 @@ S1 is the visual decision series within the DeepSignal family. Its release page,
 
 In a 16-minute simulation at one intersection, both controllers used the same schedule for 439 vehicles. Compared with a fixed-time plan optimized on prior traffic, S1 recorded **37 more stop-line crossings** by the end of peak demand and **two more** by the end of the run. Average delay in this example fell from **70.1 to 39.0 seconds per vehicle**, a **44.4%** reduction.
 
-[Model overview and comparison design](https://github.com/AIMS-Laboratory/DeepSignal-S1/blob/v1.2.0/docs/s1-1.2/README.md) · [90 s with English subtitles](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4) · [16 min bilingual replay at 1×](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4) · [v1.2.0 release and downloads](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0)
+**Standard four-way intersection** · [Model overview and comparison design](https://github.com/AIMS-Laboratory/DeepSignal-S1/blob/v1.2.0/docs/s1-1.2/README.md) · [90 s with English subtitles](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-90s-en.mp4) · [16 min bilingual replay at 1×](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-16min-zh-en.mp4) · [v1.2.0 release and downloads](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/tag/v1.2.0)
+
+**Four more junctions · 90 seconds each · Chinese and English subtitles**
+
+- Average delay per vehicle · [T-junction](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-01-t-junction-90s-zh-en.mp4) · [Signalized roundabout](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-02-signalized-roundabout-90s-zh-en.mp4)
+- Cumulative stop-line crossings and total stopped time · [Five-way intersection](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-03-five-way-intersection-90s-zh-en.mp4) · [Y-junction](https://github.com/AIMS-Laboratory/DeepSignal-S1/releases/download/v1.2.0/DeepSignal-S1-v1.2.0-demo-04-y-junction-90s-zh-en.mp4)
+
+Both controllers use the same vehicle schedule at each junction. The fixed-time plan was optimized on historical traffic only, excluding the traffic shown in the video.
 
 This release includes the demonstration and aggregate data. It does not include the 1.2 model weights.
 
